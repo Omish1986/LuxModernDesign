@@ -1,0 +1,236 @@
+I want to design a premium, modern, luxury interior design & architecture website that showcases high-quality projects, before/after transformations, service details, company story, and contact information.
+The website must feel clean, minimal, elegant, animated, and visually immersive, similar to styles used by top interior studios like Zaha Hadid, Morpholio, Studio McGee, Norm Architects, and Airbnb-luxe.
+
+⭐ Main Requirements
+
+Focus heavily on UI/UX, animations, transitions, and clean layout.
+
+Use large high-quality images, smooth fade-in / parallax effects, and scroll-trigger animations.
+
+Modern color palette:
+
+Shades of white (#ffffff, #f9f9f9)
+
+Charcoal grey (#1a1a1a)
+
+Beige / gold accent (#d4c8b4)
+
+Optional minimal pastel accent (sage / peach).
+
+Choose luxury fonts:
+
+Headings: “Playfair Display”, “Cormorant”, or “Didot”
+
+Body: “Inter”, “Poppins”, or “Avenir”
+
+Website should feel premium, calm, aesthetic, and high-end.
+
+⭐ Website Structure Needed
+1. Hero Section
+
+Full-screen image or video of interior space
+
+Minimal text with large elegant typography
+
+Subtle animation: slow fade, smooth zoom, or parallax
+
+A CTA button: "Explore Projects"
+
+Optional cursor effects
+
+2. About / Studio Section
+
+Side-by-side layout: one image, one text block
+
+Explain mission, design philosophy, values
+
+Use smooth left/right fade animation
+
+Add signature-style typography for founder name
+
+3. Services Section
+
+Show main services using icon + image + title cards:
+
+Interior Design
+
+Architecture
+
+Space Planning
+
+Renovation & Construction
+
+Furniture Design
+Cards must animate with:
+
+Hover glass effect
+
+Smooth rise animation
+
+Soft shadows
+
+4. Projects Portfolio
+
+A showcase gallery with:
+
+Masonry grid
+
+Parallax hover
+
+Smooth filter animation
+
+Category filters: Modern / Minimal / Commercial / Residential
+Project card hover shows:
+
+Title
+
+Location
+
+“View Case Study” button
+
+Clicking a project opens a case study page with:
+
+Full-screen images
+
+Before/after slider
+
+Project description
+
+Materials used
+
+Floor plan
+
+Video walkthrough
+
+5. Testimonials
+
+Minimal layout:
+
+Round profile photos
+
+Quote marks
+
+Subtle fade animation
+
+Star rating optional
+Should feel premium, calm, soft.
+
+6. Process Section
+
+Show the design workflow in steps:
+
+Consultation
+
+Concept & Moodboard
+
+3D Visualization
+
+Execution
+
+Final Delivery
+Use a timeline with vertical animation or scrolling progress.
+
+7. Contact / Quote Section
+
+A clean, elegant form:
+
+Name
+
+Email
+
+Phone
+
+Service Type
+
+Budget
+
+Upload Floor Plan Option
+Add a Google map and contact details.
+
+8. Footer
+
+Luxury minimalist footer:
+
+Logo
+
+Quick links
+
+Social icons
+
+Copyright
+
+Light line separators
+
+⭐ Animation Requirements
+
+Use:
+
+Framer Motion
+
+GSAP ScrollTrigger
+
+Subtle parallax
+
+Floating elements
+
+Smoothed easing (0.3–0.6 sec)
+
+Animations must be:
+
+Soft
+
+Professional
+
+Slow
+
+Not overdone
+
+⭐ Image Style Requirements
+
+Use consistent image style:
+
+High-quality interior shots
+
+Natural daylight
+
+Modern furniture
+
+Architectural symmetry
+
+Clean color grading (white/wood aesthetic)
+
+⭐ Optional Add-ons
+
+Add 3D room walkthrough
+
+Add interactive moodboard builder
+
+Add before/after comparison slider
+
+Add dark/light mode toggle
+
+Add floating navigation bar
+
+⭐ Output Format Required
+
+Generate:
+
+Full UI/UX design
+
+Section-by-section layout
+
+Color palette
+
+Typography
+
+Animations
+
+Component structure
+
+Responsive layout
+
+Desktop + mobile views
+
+Any illustrations or image references
+
+Make the design feel super premium, modern, luxurious, and professional, suitable for a real interior design & architecture studio.
